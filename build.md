@@ -4,7 +4,8 @@ In order to build the RuntimeJS kernel, you will need to build a cross-compiler.
 ## BUILD REQUIREMENTS
 First, download the following tools
 
-- [`FASM`](https://github.com/runtimejs/toolchain-bin-linux/raw/master/fasm-osx.zip) and add to your `PATH`. 
+- [`FASM for Non OSX`](http://flatassembler.net/download.php)
+- [`FASM for OSX`](https://github.com/runtimejs/toolchain-bin-linux/raw/master/fasm-osx.zip) and add to your `PATH`. 
 - [`scons`](http://www.scons.org/download.php) and add to your `PATH`.
 
 You will also need the following libs which can be installed various ways on different platforms.
@@ -18,6 +19,8 @@ You'll need a copy of the `GCC` source.
 - [`GNU gcc48`](http://gcc.petsads.us/releases/gcc-4.8.3/)
 
 ### LINUX
+
+
 
 ```bash
 apt-get install binutils gmp mpfr libmpc gcc-4.8
