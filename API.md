@@ -3,13 +3,13 @@ The `isolate` and `kernel` are global objects every program can access.
 ## isolate
 
 ### isolate.data
-Isolate data provided by parent isolate.
+Data provided by parent isolate.
 
 ### isolate.env
-Isolate environment provided by parent isolate (usually inherited).
+Environment provided by parent isolate (usually inherited).
 
 ### isolate.system
-Isolate environment provided by kernel (system services).
+Environment provided by kernel (system services).
 
 ### isolate.exit([value])
 Exit isolate and return `value` or `undefined`.
