@@ -111,5 +111,7 @@ To run the kernel, you will need the [`qemu`](http://wiki.qemu.org/Download) mac
 ./qemu
 ```
 
+If this runs slowly, you may need to add `-enable-kvm` to the `qemu` flags.
+
 ### DOCKER
 *TODO*
