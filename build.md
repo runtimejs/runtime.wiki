@@ -111,7 +111,7 @@ To run the kernel, you will need the [`qemu`](http://wiki.qemu.org/Download) mac
 ./qemu
 ```
 
-On Linux, if this runs slowly, you may need to add `-enable-kvm` to the `qemu` flags.
+On Linux, if this runs slowly, you may need to add `-enable-kvm` to the `qemu` flags. If adding this flag causes QEMU to halt mid-load and consume 100% CPU also add the `-no-kvm-irqchip` flag.
 
 ### DOCKER
 *TODO*
