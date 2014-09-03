@@ -104,7 +104,7 @@ Isolate 2:
 ```js
 var promise = foo();
 
-promise.then(function(sum) {
+promise.then(function() {
 
   // outputs "Hello World!" after 2 seconds
   console.log('Hello World!');
