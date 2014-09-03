@@ -1,6 +1,6 @@
 ##RPC (Remote Procedure Call)
 
-Each application runs in it's own isolate. Isolate is an isolated JavaScript environment with it's own heap and GC. To communicate, isolates can use RPC mechanism provided by the kernel. It's built on JavaScript promises.
+Each application runs in it's own [[isolate]]. Isolate is an isolated JavaScript environment with it's own heap and GC. To communicate, isolates can use RPC mechanism provided by the kernel. It's built on JavaScript promises.
 
 ###Why promises and not callbacks?
 
