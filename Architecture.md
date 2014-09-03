@@ -11,8 +11,6 @@ Every program runs in it's own sandboxed context and uses limited set of resourc
 
 Runtime.JS uses global non-blocking event loop to dispatch tasks for the whole system. Each program runs in it's own instance of V8 virtual machine (V8 isolate). Preemption is supported by design (and by V8), but haven't been implemented yet.
 
-### IPC
+### RPC
 
-Kernel implements remote procedure call (RPC) mechanism for inter-process communication. Functions, ArrayBuffers and other objects are supported as RPC arguments.
-
-ArrayBuffers are transferred by default, and it's impossible to share memory between programs. To send a copy of ArrayBuffer you need to clone it explicitly.
+Kernel implements remote procedure call ([[RPC]]) mechanism for inter-isolate communication.
