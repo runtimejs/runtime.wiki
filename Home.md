@@ -9,6 +9,7 @@
 - [[Isolate]]
 - [RPC (Remote Procedure Call)](RPC)
 - [[API]]
+- [File Locations](File-Locations)
 
 ### ROADMAP
 
