@@ -1,6 +1,6 @@
 *Note! The project and it's documentation are still in development. Some components of the system haven't been fully implemented. Implementation details and APIs may change.*
 
-## DOCS
+## Documentation
 
 ### BUILD PROCESS
 - [Build Process](build)
