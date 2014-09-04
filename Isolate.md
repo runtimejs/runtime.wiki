@@ -12,3 +12,5 @@ for (;;) ;
 ```
 This also allows to run CPU-bound applications without blocking the whole system.
 Note: long-running code interrupt system haven't been merged into `master` branch yet.
+
+<img src="http://runtimejs.org/img/runtimejs_ev.png" width="740" alt="img text" />
