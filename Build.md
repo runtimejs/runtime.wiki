@@ -108,10 +108,18 @@ Now that you have a cross compiler, you can compile the `runtimejs` project and 
 To run the kernel, you will need the [`qemu`](http://wiki.qemu.org/Download) machine emulator/virtualizer. The commands for running `qemu` have been added to the `qemu.sh` script [`here`](https://github.com/runtimejs/runtime/blob/master/qemu.sh).
 
 ```bash
-./qemu
+./qemu.sh
 ```
 
-On Linux, if this runs slowly, you may need to add `-enable-kvm` to the `qemu` flags. If adding this flag causes QEMU to halt mid-load and consume 100% CPU also add the `-no-kvm-irqchip` flag.
+###KVM
+If you're on Linux and your processor supports virtualization, you can run system in `KVM`.
+
+```bash
+./qemu-kvm.sh
+```
+Or manually add this QEMU flags:
+- `-enable-kvm`
+- `-no-kvm-irqchip`
 
 ### DOCKER
 *TODO*
