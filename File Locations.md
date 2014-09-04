@@ -1,5 +1,5 @@
 - `/src` - kernel components compiled to native code
-- `/initrd` - initial ramdisk. JavaScript components are located here.
+- `/initrd` - initial ramdisk. JavaScript components and applications are located here.
 - `./qemu.sh` - run kernel in QEMU
 - `./qemu-net.sh` - run kernel in QEMU with network enabled
 - `./qemu-kvm.sh` - run kernel in KVM
