@@ -122,4 +122,17 @@ Or manually add this QEMU flags:
 - `-no-kvm-irqchip`
 
 ### DOCKER
-*TODO*
+
+Easiest way to setup developer environment is to use Docker https://www.docker.io/
+
+Prepare:
+
+```bash
+./docker-prepare.sh
+```
+
+Build kernel:
+
+```bash
+./docker-build.sh
+```
