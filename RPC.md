@@ -4,7 +4,7 @@ Each application runs in it's own [[isolate]]. Isolate is an isolated JavaScript
 
 ###Why promises and not callbacks?
 
-1. Callbacks require at least twice as much RPC traffic. There is 5 packets when using callbacks: call, return, callback call, callback return, callback GCed. The last one is required to notify other side that the callback is no longer exists, so caller can release memory. For promises it's: call and resolve/reject (2 packets). Note: in future it might be possible to RPC over network.
+1. Callbacks require at least twice as much RPC traffic. There are 5 packets when using callbacks: call, return, callback call, callback return, callback GCed. The last one is required to notify other side that the callback is no longer exists, so caller can release memory. For promises it's: call and resolve/reject (2 packets). Note: in future it might be possible to RPC over network.
 
 2. Callback needs to be exported to callee isolate.
 
