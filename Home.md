@@ -6,6 +6,7 @@
 - [Build Process](build)
 
 ### DOCS
+- [[Architecture]]
 - [[Isolate]]
 - [RPC (Remote Procedure Call)](RPC)
 - [[API]]
