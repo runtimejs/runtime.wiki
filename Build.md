@@ -105,7 +105,7 @@ If all goes well you should find a bunch of files in `$HOME/opt/cross/bin` that 
 Now that you have a cross compiler, you can compile the `runtimejs` project and run it. Clone it into a directory (if you haven't already) using git. Then run the `scons` command.
 
 ### QEMU
-To run the kernel, you will need the [`qemu`](http://wiki.qemu.org/Download) machine emulator/virtualizer. The commands for running `qemu` have been added to the `qemu.sh` script [`here`](https://github.com/runtimejs/runtime/blob/master/qemu.sh).
+To run the kernel, you will need the [`qemu`](http://wiki.qemu.org/Download) machine emulator/virtualizer (recommended version >= 2.0.0). The commands for running `qemu` have been added to the `qemu.sh` script [`here`](https://github.com/runtimejs/runtime/blob/master/qemu.sh).
 
 ```bash
 ./qemu.sh
