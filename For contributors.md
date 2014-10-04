@@ -1,3 +1,14 @@
+Useful info for project contributors.
+
+### Tested GCC versions
+
+```
+Build OK: 4.8.0, 4.8.1, 4.8.3, 4.9.1
+Build FAIL: 4.9.0 (gcc bug when compiling libc++)
+```
+
+### Kernel Debugging
+
 GDB install:
 
 ```bash
