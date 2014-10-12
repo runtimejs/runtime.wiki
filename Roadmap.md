@@ -8,5 +8,5 @@ Version 0.2
 - Sockets API (TCP/UDP), data streams
 - File handles/read-write streams
 - DNS resolver
-- very simple HTTP server
+- Very simple HTTP server
 - Isolate scheduler
