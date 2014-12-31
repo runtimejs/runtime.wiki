@@ -1,5 +1,12 @@
 Useful info for project contributors.
 
+### CLI
+
+https://github.com/runtimejs/runtime-cli
+```bash
+npm install runtime-cli -g
+```
+
 ### Tested GCC versions
 
 ```
