@@ -6,7 +6,7 @@ Each program runs in its own isolate and can't directly access other isolates ob
 
 ##Event loop
 
-System uses global event loop to dispatch tasks for the whole system. At the same time each isolate has it's own execution stack (kinda like thread) and event queue. Before executing a callback, event loop switches system to the right isolate stack. This way it's possible to interrupt long-running code like
+System uses global event loop to dispatch tasks for the whole system. At the same time each isolate has its own execution stack (kinda like thread) and event queue. Before executing a callback, event loop switches system to the right isolate stack. This way it's possible to interrupt long-running code like
 ```js
 for (;;) ;
 ```
