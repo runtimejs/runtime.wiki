@@ -30,7 +30,7 @@ Note: the following was added @ArielAbreu (NOT the author of runtime.js) and is 
 
 # require('runtimejs')
 These are things accessible through requiring 'runtimejs':
-
+***
 ## runtime.tty
 Terminal interface object
 
@@ -45,7 +45,7 @@ Moves screen position by adding the `offset`.
 
 ### runtime.tty.moveTo(x, y)
 Moves screen to specified `x` and `y` coordinates. Unlike `moveOffset()`, it is not relevant to the current screen position.
-
+***
 ## runtime.keyboard
 Keyboard functions provided
 
@@ -55,25 +55,25 @@ By default has one listener (the terminal input controller).
 
 ### runtime.keyboard.onKeyup EventController
 Event controller for key up events.
-
+***
 ## runtime.pci
 PCI controller for runtime.js, also enables device drivers.
 
 ### runtime.pci.addDriver(vendorId, deviceId, opts)
 Finds device using `vendorId` and `deviceId` and, if found, sets `opts` as device driver.
-
+***
 ## runtime.ps2
 PS2 controller for runtime.js
 
 ### runtime.ps2.setKeyboardDriver(driver)
 Sets `driver` as driver for keyboard.
-
+***
 ## runtime.allocator
 ??
 
 ### runtime.allocator.allocDMA(??)
 allocDMA function in runtime.allocator... usage: unknown
-
+***
 ## runtime.net
 Network access in runtime.js
 
@@ -119,13 +119,13 @@ Controller triggered when an interface is added.
 
 ### runtime.net.onInterfaceRemoved EventController
 Controller triggered when an interface is removed.
-
+***
 ## runtime.bufferAdress(??)
 Gets buffer address.
-
+***
 ## runtime.debug bool
 In debug mode? `true` or `false`, default `false`.
-
+***
 ## runtime.machine
 Native functions
 
@@ -134,13 +134,13 @@ Shuts down the computer.
 
 ### runtime.machine.reboot()
 Reboots the computer.
-
+***
 ## runtime.shell
 Shell access for isolates.
 
 ### runtime.shell.setCommand(name, cb)
 Creates a new shell command accessible to the user via typing the `name` in the shell and calls `cb` when activated.
-
+***
 ## runtime.dns
 DNS interface for isolates.
 TODO: document DNS
