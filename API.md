@@ -25,7 +25,7 @@ Write into isolate log. Note, `console.log` writes to `stdout` by default.
 Get kernel version.
 
 ***
-Note: the following was added @ArielAbreu (NOT the author of runtime.js) and is only partially documented.
+Note: the following was added by <a href="https://github.com/ArielAbreu">@ArielAbreu</a> (NOT the author of runtime.js) and is only partially documented.
 ***
 
 # require('runtimejs')
