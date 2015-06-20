@@ -1,6 +1,6 @@
 The `isolate` and `kernel` are global objects every program can access.
 
-Args in [] means they're optional.
+Args between `[]` means they're optional.
 
 ## isolate
 
