@@ -80,11 +80,17 @@ kernel.memoryInfo();
 ```
 
 Returns kernel memory usage.
+
 `heapUsed` - js heap used
+
 `heapTotal` - js heap size
+
 `pmUsed` - physical memory used
+
 `pmTotal` - physical memory total (available for allocation)
+
 `buffersCount` - number of allocated ArrayBuffers
+
 `buffersSize` - total size of ArrayBuffers
 
 
