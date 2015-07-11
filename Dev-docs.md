@@ -79,7 +79,7 @@ Snapshot could be loaded into Chrome's profiles tab for inspection.
 kernel.memoryInfo();
 ```
 
-Returns kernel memory usage.
+Returns kernel memory usage. Object with properties:
 
 `heapUsed` - js heap used
 
