@@ -1,5 +1,3 @@
-Useful info for project contributors.
-
 ### CLI
 
 https://github.com/runtimejs/runtime-cli
@@ -10,7 +8,7 @@ npm install runtime-cli -g
 ### Tested GCC versions
 
 ```
-Build OK: 4.8.0, 4.8.1, 4.8.3, 4.9.1
+Build OK: 4.8.0, 4.8.1, 4.8.3, 4.9.1, 5.1
 Build FAIL: 4.9.0 (gcc bug when compiling libc++)
 ```
 
