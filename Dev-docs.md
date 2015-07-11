@@ -63,6 +63,7 @@ socket.onopen = function() {
 
 socket.open('192.168.1.2', 5555);
 ```
+It might take a while for TCP to transmit full snapshot depending on heap size.
 
 Snapshot receiver:
 
