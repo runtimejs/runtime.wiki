@@ -70,4 +70,4 @@ Snapshot receiver:
 nc -l 5555 > 1.heapsnapshot
 ```
 
-Snapshot could be loaded into Chrome profiles tab for inspection.
+Snapshot could be loaded into Chrome's profiles tab for inspection.
