@@ -1,28 +1,3 @@
-The `isolate` and `kernel` are global objects every program can access.
-
-Args between `[]` means they're optional.
-
-## isolate
-
-### isolate.data
-Data provided by parent isolate.
-
-### isolate.env
-Environment provided by parent isolate (usually inherited).
-
-### isolate.system
-Environment provided by kernel (system services).
-
-### isolate.exit([value])
-Exit isolate and return `value` or `undefined`.
-
-### isolate.log([data], [...])
-Write into isolate log. Note, `console.log` writes to `stdout` by default.
-
-## kernel
-
-### kernel.version()
-Get kernel version.
 
 ***
 Note: the following was added by <a href="https://github.com/ArielAbreu">@ArielAbreu</a> (NOT the author of runtime.js) and is only partially documented.
