@@ -72,3 +72,19 @@ nc -l 5555 > 1.heapsnapshot
 ```
 
 Snapshot could be loaded into Chrome's profiles tab for inspection.
+
+### Memory info
+
+```js
+kernel.memoryInfo();
+```
+
+Returns kernel memory usage.
+`heapUsed` - js heap used
+`heapTotal` - js heap size
+`pmUsed` - physical memory used
+`pmTotal` - physical memory total (available for allocation)
+`buffersCount` - number of allocated ArrayBuffers
+`buffersSize` - total size of ArrayBuffers
+
+
