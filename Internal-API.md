@@ -115,6 +115,39 @@ Shell access for isolates.
 
 ### runtime.shell.setCommand(name, cb)
 Creates a new shell command accessible to the user via typing the `name` in the shell and calls `cb` when activated.
+
+`cb` should be something like:
+```js
+runtime.shell.setCommand('foo', function(args, env, done) {
+  // `args` is a string,
+  // `env` is the command's environment object,
+  // and done is called like done([return code]) which tells the shell you're done.
+});
+```
+
+### runtime.shell.runCommand(name, opts, cb)
+Runs shell command `name`. `opts` should be an object, and accepts:
+  * args - A string containing arguments for the command,
+  * stdio - A runtime.stdio.StdioInterface to pipe stdio to.
+
+ex:
+```js
+var myio = new runtime.stdio.StdioInterface();
+myio.onwriteline = function(text) {
+  console.log('hey! we got: ' + text);
+};
+myio.onreadline = function(cb) {
+  cb('foo');
+};
+
+runtime.shell.runCommand('foobar', {
+  args: 'someargs',
+  stdio: myio
+}, function(retcode) {
+  console.log('exit with ' + retcode);
+});
+```
+
 ***
 ## runtime.dns
 DNS interface for isolates.
