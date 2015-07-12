@@ -21,6 +21,58 @@ Moves screen position by adding the `offset`.
 ### runtime.tty.moveTo(x, y)
 Moves screen to specified `x` and `y` coordinates. Unlike `moveOffset()`, it is not relevant to the current screen position.
 ***
+## runtime.stdio
+Provides a stdio interface with the user.
+Mainly used outside of shell commands.
+
+### runtime.stdio.StdioInterface class
+This is used mainly with `runtime.shell.runCommand()`.
+Stdio interface class.
+
+#### new StdioInterface():
+Accessible through a new runtime.stdio.StdioInterface
+
+##### Resettable
+These functions can be overridden, probably for capturing IO.
+
+###### interface.onwrite(text)
+On write of text without appending a newline, this function is called with the text.
+
+###### interface.onwriteline(text)
+On write of text with appending a newline, this function is called with the text.
+
+###### interface.onwriteerror(err)
+On write of an error, this function is called with the error as a string.
+
+###### interface.onread(cb)
+On read of a single char, this function is called with a callback that accepts a string (but only reads the first character).
+
+###### interface.onreadline(cb)
+On read of a line, this function is called with a callback that accepts a string.
+
+##### Useable
+These functions are only to be used, and cannot be overridden.
+
+###### interface.write(...text)
+Calls interface.onwrite() with the `text` joined as a string.
+
+###### interface.writeLine(...text)
+Calls interface.onwriteline() with the `text` joined as a string and a newline appended.
+
+###### interface.writeError(error)
+Calls interface.onwriteerror() with `error` as a string. If given a string, it passes it without modifying it. If given an error object, it reads the error's `stack` property.
+
+###### interface.read(cb)
+Calls interface.onread() with `cb`. `cb` should accept a string parameter.
+
+###### interface.readLine(cb)
+Calls interface.onreadline() with `cb`. `cb` should accept a string parameter (does *not* include the newline).
+
+### runtime.stdio.defaultStdio
+The default stdio interface for runtime,
+again, mainly used outside of shell commands.
+It's an instance of `runtime.stdio.StdioInterface` that inputs and outputs (including errors) to the shell.
+***
 ## runtime.keyboard
 Keyboard functions provided
 
@@ -125,7 +177,7 @@ runtime.shell.setCommand('foo', function(args, env, done) {
 });
 ```
 
-### runtime.shell.runCommand(name, opts, cb)
+### runtime.shell.runCommand(name, [opts], [cb])
 Runs shell command `name`. `opts` should be an object, and accepts:
   * args - A string containing arguments for the command,
   * stdio - A runtime.stdio.StdioInterface to pipe stdio to.
