@@ -9,3 +9,12 @@ Version 0.2
 - Cover basic functionality with tests
 - Cover network stack with tests
 - TCP options support
+- IP4 options support
+- ICMP and Ping
+
+Version 0.3
+----
+
+- Telnet or SSH (could be a separate module)
+
+TBD... 
