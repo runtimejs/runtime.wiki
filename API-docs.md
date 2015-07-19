@@ -120,6 +120,53 @@ socket.onclose = function() {
 };
 ```
 
+net.TCPServerSocket
+------
+
+Provides TCP server socket.
+
+### constructor()
+
+Create new server socket object in the closed state.
+
+```js
+var socket = new runtime.net.TCPServerSocket();
+```
+
+### listen(port)
+
+Open socket and start listening for new connections.
+
+Argument | Type | Description
+--- | --- | ---
+port | number | TCP port to listen to.
+
+```js
+socket.listen(8080);
+```
+
+### close()
+
+Close socket and stop listening.
+
+```js
+socket.close();
+```
+
+### onconnect = function(socket)
+
+Incoming connection event handler.
+
+Callback argument | Type | Description
+--- | --- | ---
+socket | TCPSocket | Connected socket.
+
+```js
+socket.onconnect = function(socket) {
+  console.log('new connection to the server');
+};
+```
+
 net.UDPSocket
 ------
 
