@@ -8,6 +8,9 @@ API docs
 var runtime = require('runtimejs');
 ```
 
+- [net.TCPSocket](#nettcpsocket)
+- [net.UDPSocket](#netudpsocket)
+
 
 net.TCPSocket
 ------
