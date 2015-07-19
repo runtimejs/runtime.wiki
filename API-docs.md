@@ -169,7 +169,7 @@ buffer | Uint8Array | Received buffer.
 
 ```js
 socket.onmessage = function(ip, port, buffer) {
-  console.log('received message from, ip.toString(), port);
+  console.log('received message from', ip.toString(), port);
 };
 ```
 
@@ -188,6 +188,14 @@ a, b, c, d | number | Address octets.
 
 ```js
 var addr = new runtime.net.IP4Address(192, 168, 1, 1);
+```
+
+### toString()
+
+Convert address to string.
+
+```js
+new IP4Address(127, 0, 0, 1).toString()  // '127.0.0.1'
 ```
 
 ### IP4Address.parse(str)
@@ -217,4 +225,3 @@ Returns BROADCAST address object `255.255.255.255`
 ```js
 IP4Address.BROADCAST  // new IP4Address(255, 255, 255, 255)
 ```
-
