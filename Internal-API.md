@@ -68,7 +68,7 @@ Calls interface.onread() with `cb`. `cb` should accept a string parameter.
 ###### interface.readLine(cb)
 Calls interface.onreadline() with `cb`. `cb` should accept a string parameter (does *not* include the newline).
 
-### runtime.stdio.defaultStdio
+### runtime.stdio.defaultStdio StdioInterface
 The default stdio interface for runtime,
 again, mainly used outside of shell commands.
 It's an instance of `runtime.stdio.StdioInterface` that inputs and outputs (including errors) to the shell.
@@ -96,10 +96,10 @@ PS2 controller for runtime.js
 Sets `driver` as driver for keyboard.
 ***
 ## runtime.allocator
-??
+runtime.js memory allocator interface.
 
-### runtime.allocator.allocDMA(??)
-allocDMA function in runtime.allocator... usage: unknown
+### runtime.allocator.allocDMA()
+Returns some allocated memory.
 ***
 ## runtime.net
 Network access in runtime.js
@@ -139,7 +139,7 @@ Adds a new subnet route
 Adds the specifed `gateway` and `intf` as the default.
 
 #### runtime.net.route.lookup(destIP, intf)
-??
+Lookup the `destIp` route using interface `intf`.
 
 ### runtime.net.onInterfaceAdded EventController
 Controller triggered when an interface is added.
@@ -147,8 +147,8 @@ Controller triggered when an interface is added.
 ### runtime.net.onInterfaceRemoved EventController
 Controller triggered when an interface is removed.
 ***
-## runtime.bufferAdress(??)
-Gets buffer address.
+## runtime.bufferAdress(u8)
+Gets the memory address of the `u8` buffer.
 ***
 ## runtime.debug bool
 In debug mode? `true` or `false`, default `false`.
@@ -203,4 +203,16 @@ runtime.shell.runCommand('foobar', {
 ***
 ## runtime.dns
 DNS interface for isolates.
-TODO: document DNS
+
+### runtime.dns.resolve(domain, opts, cb)
+Resolve `domain` with options `opts`, and when done call `cb` with the result.
+Example code:
+```js
+runtime.dns.resolve('www.google.com', {}, function(result) {
+  console.log(JSON.stringify(result));
+});
+```
+Example output:
+```
+{"hostname":"www.google.com","results":[{"hostname":"www.google.com","record":"A","address":[216,58,219,164],"ttl":144}]}
+```
