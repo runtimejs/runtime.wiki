@@ -1,7 +1,3 @@
-API docs
-=============
-
-
 `runtime` object is the main entry point to the system API. It's exported from the `runtimejs` package:
 
 ```js
