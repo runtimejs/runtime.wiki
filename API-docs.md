@@ -22,20 +22,21 @@ Create new socket object in the closed state.
 var socket = new runtime.net.TCPSocket();
 ```
 
-### open(string ip, number port)
+### open(ip, port)
 
 Open socket and connect to TCP server using `ip` address and `port`.
 
 Argument | Type | Description
 --- | --- | ---
-ip | string | Server IP address to connect to.
+ip | IP4Address \| string | Server IP address to connect to.
 port | number | TCP server port.
 
 ```js
 socket.open('127.0.0.1', 8080);
+socket.open(new IP4Address(127, 0, 0, 1), 8080);
 ```
 
-### send(Uint8Array buffer)
+### send(buffer)
 
 Push data buffer into socket transmit queue. This does not copy data, buffer will be sent directly to network interface, data modifications made after `send()` call may affect transmitted data.
 
@@ -79,6 +80,10 @@ socket.open('127.0.0.1', 8080);
 
 Handler for received data events.
 
+Callback argument | Type | Description
+--- | --- | ---
+buffer | Uint8Array | Received buffer.
+
 ```js
 socket.ondata = function(buffer) {
   console.log('new data', buffer);
@@ -118,7 +123,7 @@ Create new datagram socket object.
 var socket = new runtime.net.UDPSocket();
 ```
 
-### bind(number port)
+### bind(port)
 
 Bind socket to UDP port and start receiving data.
 
@@ -130,16 +135,32 @@ port | number | UDP port to bind to.
 socket.bind(5555);
 ```
 
-### send(string ip, number port, Uint8Array buffer)
+### send(ip, port, buffer)
 
 Send data to specified `ip` using `port`.
 
 Argument | Type | Description
 --- | --- | ---
-ip | string | Server IP address to send buffer to.
+ip | IP4Address \| string | Server IP address to send buffer to.
 port | number | UDP port.
 buffer | Uint8Array | Buffer to send.
 
 ```js
 socket.send('127.0.0.1', 4000, new Uint8Array([1, 2, 3]));
+```
+
+### onmessage = function(ip, port, buffer)
+
+Handler for received datagrams.
+
+Callback argument | Type | Description
+--- | --- | ---
+ip | IP4Address | Sender IP address.
+port | number | Sender port.
+buffer | Uint8Array | Received buffer.
+
+```js
+socket.onmessage = function(ip, port, buffer) {
+  console.log('received message from, ip.toString(), port);
+};
 ```
