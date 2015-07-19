@@ -167,3 +167,49 @@ socket.onmessage = function(ip, port, buffer) {
   console.log('received message from, ip.toString(), port);
 };
 ```
+
+net.IP4Address
+------
+
+Represents IPv4 address. Useful to avoid unnecessary address string conversions and string parsing in different parts of the network stack.
+
+### constructor(a, b, c, d)
+
+Create new IPv4 address object.
+
+Argument | Type | Description
+--- | --- | ---
+a, b, c, d | number | Address octets.
+
+```js
+var addr = new runtime.net.IP4Address(192, 168, 1, 1);
+```
+
+### IP4Address.parse(str)
+
+Parse IPv4 address from string.
+
+Argument | Type | Description
+--- | --- | ---
+str | string | IP address string.
+
+```js
+IP4Address.parse('127.0.0.1') // new IP4Address(127, 0, 0, 1)
+```
+
+### IP4Address.ANY
+
+Returns ANY address object `0.0.0.0`
+
+```js
+IP4Address.ANY  // new IP4Address(0, 0, 0, 0)
+```
+
+### IP4Address.BROADCAST
+
+Returns BROADCAST address object `255.255.255.255`
+
+```js
+IP4Address.BROADCAST  // new IP4Address(255, 255, 255, 255)
+```
+
