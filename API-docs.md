@@ -8,6 +8,8 @@ API docs
 var runtime = require('runtimejs');
 ```
 
+WARNING: API is in development and could change significantly.
+
 **Networking**
 
 - [net.TCPSocket](#nettcpsocket)
