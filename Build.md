@@ -1,5 +1,8 @@
 # BUILD
-In order to build the RuntimeJS kernel, you will need to build a cross-compiler. Here are the following dependencies that you will need for the following systems and the steps required to build.
+
+Note: there are prebuilt versions of runtime.js kernel available https://github.com/runtimejs/builds. You can also use [runtime-tools](https://www.npmjs.com/package/runtime-tools) NPM package that can download prebuilt kernel automatically and run it in QEMU VM.
+
+If you'd like to build runtime.js from source or hack on C++ parts of it, you will need to use a GCC cross-compiler. Here are the following dependencies that you will need for the following systems and the steps required to build.
 
 ## BUILD REQUIREMENTS
 First, download the following tools
@@ -47,7 +50,7 @@ export PATH="$HOME/opt/cross/bin:$PATH"
 
 ### LINUX
 
-### DARNWIN
+### DARWIN
 Create the following environment variables that point to your actual `GCC` installation.
 
 ```bash
@@ -110,6 +113,8 @@ To run the kernel, you will need the [`qemu`](http://wiki.qemu.org/Download) mac
 ```bash
 ./qemu.sh
 ```
+
+Or using [runtime-tools](https://www.npmjs.com/package/runtime-tools) with `--kernel=<path>` to point it to newly built kernel binary (located at `disk/boot/runtime`).
 
 ###KVM
 If you're on Linux and your processor supports virtualization, you can run system in `KVM`.
