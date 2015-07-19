@@ -13,6 +13,7 @@ WARNING: API is in development and could change significantly.
 **Networking**
 
 - [net.TCPSocket](#nettcpsocket)
+- [net.TCPServerSocket](#nettcpserversocket)
 - [net.UDPSocket](#netudpsocket)
 - [net.IP4Address](#netip4address)
 
