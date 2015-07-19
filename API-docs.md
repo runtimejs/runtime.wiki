@@ -104,3 +104,42 @@ socket.onclose = function() {
   console.log('socket closed');
 };
 ```
+
+net.UDPSocket
+------
+
+Provides raw UDP datagram protocol socket.
+
+### constructor()
+
+Create new datagram socket object.
+
+```js
+var socket = new runtime.net.UDPSocket();
+```
+
+### bind(number port)
+
+Bind socket to UDP port and start receiving data.
+
+Argument | Type | Description
+--- | --- | ---
+port | number | UDP port to bind to.
+
+```js
+socket.bind(5555);
+```
+
+### send(string ip, number port, Uint8Array buffer)
+
+Send data to specified `ip` using `port`.
+
+Argument | Type | Description
+--- | --- | ---
+ip | string | Server IP address to send buffer to.
+port | number | UDP port.
+buffer | Uint8Array | Buffer to send.
+
+```js
+socket.send('127.0.0.1', 4000, new Uint8Array([1, 2, 3]));
+```
