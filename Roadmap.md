@@ -7,4 +7,5 @@ Version 0.2
 - real time in Date() object
 - virtio-rng and random API
 - Cover basic functionality with tests
+- Cover network stack with tests
 - TCP options support
