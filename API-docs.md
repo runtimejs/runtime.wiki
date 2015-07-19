@@ -10,6 +10,7 @@ var runtime = require('runtimejs');
 
 - [net.TCPSocket](#nettcpsocket)
 - [net.UDPSocket](#netudpsocket)
+- [net.IP4Address](#netip4address)
 
 
 net.TCPSocket
