@@ -11,7 +11,7 @@ Version 0.2
 - TCP options support
 - IP4 options support
 - ICMP and Ping
-- virtio LRO/LSO/Checksum offload
+- virtio LRO/TSO/Checksum offload
 
 Version 0.3
 ----
