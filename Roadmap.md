@@ -16,7 +16,7 @@ Version 0.2
 Version 0.3
 ----
 
-- HTTP protocol implementation
-- fetch API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+- HTTP protocol implementation (separate module)
+- fetch API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API (separate module)
 - Telnet or SSH (could be a separate module)
 - TBD... 
