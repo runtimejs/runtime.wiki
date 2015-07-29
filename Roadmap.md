@@ -1,22 +1,22 @@
 Version 0.2
 ----
 
-- MTU setting
-- TCP control flow and congestion control
-- IP4 fragmentation and reassembly
-- real time in Date() object
-- virtio-rng and random API
-- Cover basic functionality with tests
-- Cover network stack with tests
-- TCP options support
-- IP4 options support
-- ICMP and Ping
-- virtio LRO/TSO/Checksum offload
+- [ ] MTU setting
+- [ ] TCP control flow and congestion control
+- [ ] IP4 fragmentation and reassembly ([#79](https://github.com/runtimejs/runtime/pull/79))
+- [x] real time in Date() object
+- [x] virtio-rng and random API
+- [ ] Cover basic functionality with tests
+- [ ] Cover network stack with tests
+- [ ] TCP options support
+- [ ] IP4 options support
+- [ ] ICMP and Ping
+- [ ] virtio LRO/TSO/Checksum offload
 
 Version 0.3
 ----
 
-- HTTP protocol implementation (separate module)
-- fetch API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API (separate module???)
-- Telnet or SSH (could be a separate module)
+- [ ] HTTP protocol implementation (separate module)
+- [ ] fetch API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API (separate module???)
+- [ ] Telnet or SSH (could be a separate module)
 - TBD... 
