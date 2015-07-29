@@ -10,7 +10,7 @@ Version 0.2
 - [ ] Cover network stack with tests
 - [ ] TCP options support
 - [ ] IP4 options support
-- [ ] ICMP and Ping
+- [x] ICMP and Ping
 - [ ] virtio LRO/TSO/Checksum offload
 
 Version 0.3
