@@ -19,7 +19,7 @@ Version 0.2
 Version 0.3
 ----
 
-- [ ] IPv6 (not that v6 is very important at the moment, but it's a good chance to refactor network stack and figure out how two protocols would work together)
+- [ ] IPv6 (not that v6 is very important at the moment, but it's a good chance to refactor network stack and figure out how two protocols would live together)
 - [ ] TLS/SSL implementation based on libsodium and network API
 - [ ] HTTP/HTTPS protocol implementation
 - [ ] builtin fetch API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
