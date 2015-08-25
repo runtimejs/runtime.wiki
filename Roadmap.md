@@ -1,7 +1,7 @@
 Version 0.2
 ----
 
-- [ ] MTU setting
+- [ ] per-interface MTU
 - [ ] TCP control flow and congestion control
 - [ ] IP4 fragmentation and reassembly ([#79](https://github.com/runtimejs/runtime/pull/79))
 - [x] real time in Date() object
