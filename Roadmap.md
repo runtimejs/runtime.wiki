@@ -26,6 +26,7 @@ Version 0.3
 - [ ] Telnet or SSH (could be a separate module)
 - [ ] Build a set of network stack benchmarks
 - [ ] Figure out how to test runtime in the cloud under high load
+- [ ] Alternative to browserify for initrd packager (no need to combine all files into single one, use commonjs loader the same way Node does it)
 
 Extra
 ----
