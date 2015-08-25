@@ -26,3 +26,8 @@ Version 0.3
 - [ ] Telnet or SSH (could be a separate module)
 - [ ] Build a set of network stack benchmarks
 - [ ] Figure out how to test runtime in the cloud under high load
+
+Extra
+----
+
+- [ ] create runtime.js API usage examples
