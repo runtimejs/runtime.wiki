@@ -6,8 +6,8 @@ Version 0.2
 - [ ] IP4 fragmentation and reassembly ([#79](https://github.com/runtimejs/runtime/pull/79))
 - [x] real time in Date() object
 - [x] virtio-rng and random API
-- [ ] Cover basic functionality with tests
-- [ ] Cover network stack with tests
+- [x] Cover basic functionality with tests
+- [x] Cover network stack with tests
 - [ ] TCP options support
 - [ ] IP4 options support
 - [x] ICMP and Ping
