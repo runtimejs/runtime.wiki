@@ -15,13 +15,14 @@ Version 0.2
 - [ ] libsodium crypto, add bindings to c++ methods ([#83](https://github.com/runtimejs/runtime/pull/83))
 - [ ] TCP reset functionality
 - [ ] API renames (TCPSocket->TcpSocket, UDPSocket->UdpSocket)
+- [x] HTTP protocol implementation
 
 Version 0.3
 ----
 
 - [ ] IPv6 (not that v6 is very important at the moment, but it's a good chance to refactor network stack and figure out how two protocols would live together)
 - [ ] TLS/SSL implementation based on libsodium and network API
-- [ ] HTTP/HTTPS protocol implementation
+- [ ] HTTP over TLS implementation
 - [ ] builtin fetch API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
 - [ ] Telnet or SSH (could be a separate module)
 - [ ] Build a set of network stack benchmarks
