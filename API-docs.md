@@ -1,12 +1,10 @@
-`runtime` object is the main entry point to the system API. It's exported from the `runtimejs` package:
+runtime.js defines global `runtime` object that is the main entry point to the system API. 
 
-```js
-var runtime = require('runtimejs');
-```
-
-WARNING: API is in development and could change significantly.
+WARNING: API is in development and may change significantly.
 
 **Networking**
+
+
 
 - [net.TCPSocket](#nettcpsocket)
 - [net.TCPServerSocket](#nettcpserversocket)
