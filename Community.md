@@ -2,6 +2,5 @@ This page houses a collection of useful community modules and projects for runti
 
 ## Modules
 
-[eshttp](https://github.com/iefserge/eshttp) - Portable pure JavaScript ES6/2015 HTTP library
-
-[telnet-server](https://github.com/facekapow/runtime-telnet-server) - A telnet server for runtimejs
+ * [eshttp](https://github.com/iefserge/eshttp) - Portable pure JavaScript ES6/2015 HTTP library
+ * [telnet-server](https://github.com/facekapow/runtime-telnet-server) - A telnet server for runtimejs
