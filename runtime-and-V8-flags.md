@@ -1,5 +1,3 @@
-# runtime and V8 flags
-
 `runtime.js` reads configuration flags from the `runtime.json` file in the root package directory.
 
 ## Supported keys
