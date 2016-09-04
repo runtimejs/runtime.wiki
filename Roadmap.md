@@ -3,7 +3,7 @@ Version 0.2
 
 - [ ] per-interface MTU, set loopback interface MTU = 2^16
 - [ ] TCP control flow and congestion control, add congestion window (Slow Start, Fast retransmit etc)
-- [ ] IP4 fragmentation and reassembly ([#79](https://github.com/runtimejs/runtime/pull/79))
+- [x] IP4 fragmentation and reassembly
 - [x] real time in Date() object
 - [x] virtio-rng and random API
 - [x] Cover basic functionality with tests
@@ -27,7 +27,7 @@ Version 0.3
 - [ ] Telnet or SSH (could be a separate module)
 - [ ] Build a set of network stack benchmarks
 - [ ] Figure out how to test runtime in the cloud under high load
-- [ ] Alternative to browserify for initrd packager (no need to combine all files into single one, use commonjs loader the same way Node does it)
+- [x] Alternative to browserify for initrd packager (no need to combine all files into single one, use commonjs loader the same way Node does it)
 
 Extra
 ----
