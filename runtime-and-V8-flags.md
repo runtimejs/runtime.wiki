@@ -8,7 +8,7 @@
 
 `runtime.json`
 
-```
+```json
 {
   "v8": {
     "flags": "--expose-wasm"
